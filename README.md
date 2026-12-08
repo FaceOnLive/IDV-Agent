@@ -122,25 +122,25 @@ Real UI, recorded from the running app with isolated demo data.
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img src="media/videos/agent-walkthrough.gif" alt="Agent chat — describe the need, the solution takes shape live." width="100%" />
+<img src="media/videos/face-liveness.gif" alt="Face liveness — reject photos, screens and masks." width="100%" />
 
-<sub>Agent chat — describe the need, the solution takes shape live.</sub>
+<sub>Face liveness — reject photos, screens and masks.</sub>
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<img src="media/videos/face-liveness.gif" alt="Face liveness — reject photos, screens and masks." width="100%" />
+<img src="media/videos/face-matching.gif" alt="Face matching — 1:1 against the ID portrait." width="100%" />
 
-<sub>Face liveness — reject photos, screens and masks.</sub>
+<sub>Face matching — 1:1 against the ID portrait.</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img src="media/videos/face-matching.gif" alt="Face matching — 1:1 against the ID portrait." width="100%" />
+<img src="media/videos/id-document.gif" alt="ID document reading — OCR, MRZ and fields." width="100%" />
 
-<sub>Face matching — 1:1 against the ID portrait.</sub>
+<sub>ID document reading — OCR, MRZ and fields.</sub>
 
 </td>
 <td width="50%" valign="top" align="center">
@@ -223,11 +223,3 @@ Questions about licensing, a pilot or your platform? **[Request an evaluation](h
   <a href="https://wa.me/+17074043606" title="FaceOnLive on WhatsApp"><img src="media/brand/icons/whatsapp.svg" alt="FaceOnLive on WhatsApp" width="36" height="36"></a>&emsp;
   <a href="https://t.me/faceonlive" title="FaceOnLive on Telegram"><img src="media/brand/icons/telegram.svg" alt="FaceOnLive on Telegram" width="36" height="36"></a>
 </p>
-
-<div align="center">
-
-<sub>All screenshots and animations are generated from the real application UI with isolated demo data — no real identity documents, credentials or customer data.</sub>
-
-<sub><a href="https://faceonlive.com">FaceOnLive</a> — self-hosted identity verification, trusted on your own infrastructure.</sub>
-
-</div>
