@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Face Liveness &amp; Age Demo | FaceOnLive</title>
+  <meta name="description" content="Free online demo of FaceOnLive passive face liveness detection (anti-spoofing) plus face-based age estimation for age-gating. One image, on-premise and on-device SDK.">
+  <meta name="keywords" content="face liveness detection, passive liveness, anti-spoofing, presentation attack detection, PAD, deepfake, face anti spoofing SDK, on-premise biometrics">
+  <meta name="author" content="FaceOnLive">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f97316">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FaceOnLive">
+  <meta property="og:title" content="Face Liveness &amp; Age Demo | FaceOnLive">
+  <meta property="og:description" content="Free online demo of FaceOnLive passive face liveness detection (anti-spoofing) plus face-based age estimation for age-gating. One image, on-premise and on-device SDK.">
+  <meta property="og:url" content="https://faceonlive-face-liveness-detection-sdk.hf.space/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;450;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var theme = null
+      try { theme = localStorage.getItem("fp-theme") } catch (e) {}
+      if (!theme) theme = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
+      document.documentElement.dataset.theme = theme
+    })()
+  </script>
+</head>
+<body>
+  <div id="fp-top"></div>
+  <div id="app"><noscript><p class="seo-fallback">This test portal needs JavaScript. Visit <a href="https://faceonlive.com">faceonlive.com</a> or the <a href="https://solutions.faceonlive.si">portal</a>.</p></noscript></div>
+  <footer class="foot-min">
+    <span class="fm-brand">© FaceOnLive</span>
+    <nav class="fm-links" aria-label="FaceOnLive links">
+      <a href="https://faceonlive.com" target="_blank" rel="noopener">Website</a>
+      <a href="https://solutions.faceonlive.si" target="_blank" rel="noopener">Portal</a>
+      <a href="https://solutions.faceonlive.si/docs" target="_blank" rel="noopener">API docs</a>
+    </nav>
+    <p class="fm-note">Images you submit are sent to the FaceOnLive Identity API for processing and kept with the request. Only upload images you have the right to share.</p>
+  </footer>
+  <script type="application/json" id="fol-space">{"id": "face-liveness", "title": "Face Liveness & Age", "tools": ["liveness", "age"], "samples": {"face": ["samples/fol-face-1.jpg", "samples/fol-face-5.jpg", "samples/spoof-1.jpg", "samples/spoof-2.jpg"], "faceage": ["samples/fol-face-2.jpg", "samples/fol-face-3.jpg", "samples/fol-face-4.jpg", "samples/fol-face-6.jpg"]}, "github": "https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux", "logo": ""}</script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
