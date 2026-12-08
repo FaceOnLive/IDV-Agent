@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ID Document Recognition &amp; Verification Demo | FaceOnLive</title>
+  <meta name="description" content="Free online demo of FaceOnLive ID document recognition &amp; verification — OCR, MRZ, portrait and document-authenticity, plus one-call eKYC (document + selfie liveness + face match). On-premise and on-device SDK.">
+  <meta name="keywords" content="ID document recognition, passport OCR, ID card OCR, driver license OCR, MRZ reader, document reader SDK, eKYC, on-premise document recognition">
+  <meta name="author" content="FaceOnLive">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f97316">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FaceOnLive">
+  <meta property="og:title" content="ID Document Recognition &amp; Verification Demo | FaceOnLive">
+  <meta property="og:description" content="Free online demo of FaceOnLive ID document recognition &amp; verification — OCR, MRZ, portrait and document-authenticity, plus one-call eKYC (document + selfie liveness + face match). On-premise and on-device SDK.">
+  <meta property="og:url" content="https://faceonlive-id-document-recognition-sdk.hf.space/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;450;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var theme = null
+      try { theme = localStorage.getItem("fp-theme") } catch (e) {}
+      if (!theme) theme = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
+      document.documentElement.dataset.theme = theme
+    })()
+  </script>
+</head>
+<body>
+  <div id="fp-top"></div>
+  <div id="app"><noscript><p class="seo-fallback">This test portal needs JavaScript. Visit <a href="https://faceonlive.com">faceonlive.com</a> or the <a href="https://solutions.faceonlive.si">portal</a>.</p></noscript></div>
+  <footer class="foot-min">
+    <span class="fm-brand">© FaceOnLive</span>
+    <nav class="fm-links" aria-label="FaceOnLive links">
+      <a href="https://faceonlive.com" target="_blank" rel="noopener">Website</a>
+      <a href="https://solutions.faceonlive.si" target="_blank" rel="noopener">Portal</a>
+      <a href="https://solutions.faceonlive.si/docs" target="_blank" rel="noopener">API docs</a>
+    </nav>
+    <p class="fm-note">Images you submit are sent to the FaceOnLive Identity API for processing and kept with the request. Only upload images you have the right to share.</p>
+  </footer>
+  <script type="application/json" id="fol-space">{"id": "id-document", "title": "ID Document Recognition & Verification", "tools": ["doc-read", "verify"], "samples": {"document": ["samples/id-front.png", "samples/id-back.png"], "verify": ["samples/id-front.png", "samples/selfie.png", "samples/id-back.png"]}, "github": "https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux", "logo": ""}</script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
