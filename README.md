@@ -226,7 +226,7 @@ Questions about licensing, a pilot or your platform? **[Request an evaluation](h
 
 <div align="center">
 
-<sub>All screenshots and animations are generated from the real application UI with isolated demo data — no real identity documents, credentials or customer data. See <code>readme-generator/</code>.</sub>
+<sub>All screenshots and animations are generated from the real application UI with isolated demo data — no real identity documents, credentials or customer data.</sub>
 
 <sub><a href="https://faceonlive.com">FaceOnLive</a> — self-hosted identity verification, trusted on your own infrastructure.</sub>
 
