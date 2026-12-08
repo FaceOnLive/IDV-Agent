@@ -43,7 +43,7 @@ Describe what your app or agent has to verify in plain language. IDV-Agent propo
 
 <img src="media/videos/agent-walkthrough.gif" alt="Agent chat — describe the need, the solution takes shape live." width="90%" />
 
-<sub>Agent chat — describe the need, the solution takes shape live. · <a href="media/videos/agent-walkthrough.mp4">▶ MP4</a> · <a href="media/videos/agent-walkthrough.webm">WebM</a></sub>
+<sub>Agent chat — describe the need, the solution takes shape live.</sub>
 
 </div>
 
