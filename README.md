@@ -1,96 +1,233 @@
-<div align="center">
-   <a href="https://www.faceonlive.com/">Website</a>
-    ·
-   <a href="https://portfolio.faceonlive.com">Portfolio</a>  
-    ·
-    <a href="https://www.huggingface.co/FaceOnLive">Hugging Face</a>
-    ·
-    <a href="https://github.com/FaceOnLive/Mask-Face-Attendance-App-Flutter">Face Attendance</a>  
-    ·
-    <a href="mailto:contact@faceonlive.com">Contact</a>
-</div>
-
-# 🔐 IDKit - Next-Gen Identity Verification Platform
-### Transform Your KYC Process with AI-Powered Biometric Security
-
 <p align="center">
-  <img src="/doc/screenshot_1.png" width="600" alt="IDKit Overview">
-  <br>
-  <em>IDKit Overview</em>
+  <a href="https://faceonlive.com/"><img src="media/brand/faceonlive-banner.svg" alt="FaceOnLive" width="288" height="100"></a>
 </p>
 
-## 🎥 See IDKit in Action
-[![IDKit Demo](https://github.com/user-attachments/assets/56f94f2c-fd1f-46f0-becc-346e505d8154)](https://www.youtube.com/watch?v=4po8rVoGVFo)
-
-> 🎬 [Watch our 1-minute demo showcasing IDKit's powerful features](https://www.youtube.com/watch?v=4po8rVoGVFo)
-
-## 🌟 Why Choose IDKit?
-
-Transform your application's identity verification process with our enterprise-grade eKYC solution. Powered by cutting-edge AI and biometric technology, IDKit ensures secure, compliant, and frictionless user verification.
-
-## 📚 Resources
-- [Integration Guide](https://docs.faceonlive.com/idkit-self-host-kyc-platform)
-- [API Documentation](https://docs.faceonlive.com/sdk-integrated-server)
-- [SDK-Integrated Server](https://faceonlive.com/projects/id-verification-sdk-suite)
-- [HuggingFace Demos for ID Document Recognition, ID Liveness Check, Face Liveness Detection, Face Matching](https://www.huggingface.co/FaceOnLive)
-- ⭐️ Don’t forget to star this repo if you find it useful!
-
-## 🔥 **Get a Server with Full ID Verification SDKs Installed for Just $1200!** 🚀  
-#### ✅ Powerful Verification Tools
-#### ✅ Ready-to-Use Setup
-#### ✅ One-Time Affordable Price
-#### ✅ Unlimited Life-Time Transactions
-
-[**Don't miss out—Secure Your Server Today!** 🔐](https://faceonlive.com/projects/id-verification-sdk-suite)
-
-## 🚀 What Sets Us Apart
-
-### 🔍 Advanced eKYC Suite
-- **Real-time Document Authentication** - Instant verification of 10000+ ID types from 200+ countries and regions
-- **AI-Powered Face Liveness** - Prevent spoofing with depth detection
-- **Smart ID-to-Selfie Matching** - 99.9% accuracy in face comparison
-- **ID Document Liveness Detection** - AI-Powered Document Authenticity Check
-
-### 🛡️ Enterprise-Grade Security
-- **Access Control** - Role-based permissions
-- **Session Intelligence** - Advanced session management
-- **Document Integrity** - ML-powered tampering detection
-
-### 🔌 Seamless Integration
-- **Developer-First API** - RESTful endpoints with comprehensive documentation
-- **Real-time Updates** - Webhook integration for instant notifications
-- **Cross-Platform Support** - Supports for all major platforms
-
-## 💫 Our Impact
-- **15 Seconds** Average Verification Time
-- **99.5%** Accuracy Rate
-- **10000+** Supported ID Document Types
-- **200+** Countries and Regions Supported
-
-## 📸 Product Screenshots
-
 <div align="center">
-  <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
-    <img src="/doc/screenshot_2.png" alt="Verification Result" width="45%"/>
-    <img src="/doc/screenshot_3.png" alt="Face Comparison" width="45%"/>
-  </div>
-  
-  <div style="display: flex; justify-content: space-between;">
-    <img src="/doc/screenshot_4.png" alt="Moderators" width="45%"/>
-    <img src="/doc/screenshot_6.png" alt="Dashboard" width="45%"/>
-  </div>
+
+<h2>On-premises identity verification you fully control</h2>
+
+<p>Run face recognition, passive liveness detection, and ID document checks on your servers or your users' devices.</p>
+
+<p>
+<a href="https://docs.faceonlive.com/"><img src="media/brand/buttons/docs.svg" alt="Read the docs" width="137" height="28"></a>&nbsp;
+<a href="https://huggingface.co/FaceOnLive"><img src="media/brand/buttons/demos.svg" alt="Try live demos" width="142" height="28"></a>&nbsp;
+<a href="https://faceonlive.com/contacts/"><img src="media/brand/buttons/evaluation.svg" alt="Request evaluation" width="152" height="28"></a>
+<br>
+  <a href="https://faceonlive.com/" title="FaceOnLive website"><img src="media/brand/icons/faceonlive.svg" alt="FaceOnLive website" width="24" height="24"></a>&ensp;
+  <a href="mailto:contact@faceonlive.com" title="Email FaceOnLive"><img src="media/brand/icons/email.svg" alt="Email FaceOnLive" width="24" height="24"></a>&ensp;
+  <a href="https://www.linkedin.com/company/faceonlive-sdk/" title="FaceOnLive on LinkedIn"><img src="media/brand/icons/linkedin.svg" alt="FaceOnLive on LinkedIn" width="24" height="24"></a>&ensp;
+  <a href="https://x.com/face_on_live" title="FaceOnLive on X"><img src="media/brand/icons/x.svg" alt="FaceOnLive on X" width="24" height="24"></a>&ensp;
+  <a href="https://huggingface.co/FaceOnLive" title="FaceOnLive on Hugging Face"><img src="media/brand/icons/huggingface.svg" alt="FaceOnLive on Hugging Face" width="24" height="24"></a>&ensp;
+  <a href="https://rapidapi.com/organization/faceonlive-inc" title="FaceOnLive APIs on RapidAPI"><img src="media/brand/icons/api.svg" alt="FaceOnLive APIs on RapidAPI" width="24" height="24"></a>&ensp;
+  <a href="https://join.slack.com/t/faceonlive/shared_invite/zt-2drx19c5t-vQsR4TUGPD8oL7i7BXdKZA" title="FaceOnLive Slack"><img src="media/brand/icons/slack.svg" alt="FaceOnLive Slack" width="24" height="24"></a>&ensp;
+  <a href="https://wa.me/+17074043606" title="FaceOnLive on WhatsApp"><img src="media/brand/icons/whatsapp.svg" alt="FaceOnLive on WhatsApp" width="24" height="24"></a>&ensp;
+  <a href="https://t.me/faceonlive" title="FaceOnLive on Telegram"><img src="media/brand/icons/telegram.svg" alt="FaceOnLive on Telegram" width="24" height="24"></a>
+<br>
+<a href="https://solutions.faceonlive.si/"><img src="media/brand/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23"></a>&nbsp;
+Self-hosted identity checks for AI agents via MCP and REST.
+</p>
+
 </div>
 
-## 🤝 Let's Connect
+---
 
-Ready to revolutionize your identity verification process? Our team of experts is here to help!
+<div align="center">
 
-- 📧 **Email**: contact@faceonlive.com
-- 💬 **Support**: Available on our [website](https://faceonlive.com)
-- ⭐️ **Contribute**: Don’t forget to star this repo if you find it useful!
+### IDV-Agent — identity verification as tools, not as a project
+
+Describe what your app or agent has to verify in plain language. IDV-Agent proposes a complete identity-verification solution, lets you test every engine live, and delivers it to your own private GitHub repository: Docker services, generated backend / web / mobile projects, on-device SDKs, an MCP server and a per-request license — all running on your own infrastructure.
+
+</div>
+
+<div align="center">
+
+<img src="media/videos/agent-walkthrough.gif" alt="Agent chat — describe the need, the solution takes shape live." width="90%" />
+
+<sub>Agent chat — describe the need, the solution takes shape live. · <a href="media/videos/agent-walkthrough.mp4">▶ MP4</a> · <a href="media/videos/agent-walkthrough.webm">WebM</a></sub>
+
+</div>
 
 ---
 
-[FaceOnLive](https://faceonlive.com) - Trusted by leading companies worldwide for secure and efficient on-premises identity verification solutions
+## How it works
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="150"><b>💬 Chat</b><br /><sub>Describe the need</sub></td>
+<td align="center" width="34"><sub>➜</sub></td>
+<td align="center" width="150"><b>🧪 Test</b><br /><sub>Try the engines live</sub></td>
+<td align="center" width="34"><sub>➜</sub></td>
+<td align="center" width="150"><b>📤 Submit</b><br /><sub>A person reviews it</sub></td>
+<td align="center" width="34"><sub>➜</sub></td>
+<td align="center" width="150"><b>🚀 Integrate</b><br /><sub>Delivered to your repo</sub></td>
+</tr>
+</table>
+
+</div>
 
 ---
+
+## Verification capabilities
+
+Six engines, one tool call each — mix exactly what your use case needs.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+🧑‍🤝‍🧑 <b>Face match (1:1)</b><br /><sub>Confirm a live selfie is the same person as a reference portrait — document photo or enrolled face.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+🛡️ <b>Face liveness</b><br /><sub>Presentation-attack detection: reject printed photos, screen replays and masks from a single selfie.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+🔎 <b>Face search (1:N)</b><br /><sub>Identify a face against a gallery for attendance, access control or deduplication.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+🪪 <b>ID document reading</b><br /><sub>Read cards, passports and driver's licenses — printed text, MRZ and barcode — from 10,000+ document types.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+📄 <b>ID document liveness</b><br /><sub>Detect screen replays, printed copies and photocopied documents, not just a genuine physical ID.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+🎂 <b>Age verification</b><br /><sub>Estimate age from a live selfie and check it against a minimum. Screening, not legal proof of age.</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+## See it in action
+
+Real UI, recorded from the running app with isolated demo data.
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<img src="media/videos/agent-walkthrough.gif" alt="Agent chat — describe the need, the solution takes shape live." width="100%" />
+
+<sub>Agent chat — describe the need, the solution takes shape live.</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<img src="media/videos/face-liveness.gif" alt="Face liveness — reject photos, screens and masks." width="100%" />
+
+<sub>Face liveness — reject photos, screens and masks.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<img src="media/videos/face-matching.gif" alt="Face matching — 1:1 against the ID portrait." width="100%" />
+
+<sub>Face matching — 1:1 against the ID portrait.</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<img src="media/videos/requests-walkthrough.gif" alt="My requests — status, private repo and team messaging." width="100%" />
+
+<sub>My requests — status, private repo and team messaging.</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## Delivered to your private GitHub repository
+
+<div align="center">
+
+<table><tr><td width="132" align="center"><img src="media/icons/journey-repo.webp" height="96" alt="Private repo" /></td><td>On approval, a complete solution is built and pushed to a <b>private GitHub repository you own</b>, then runs entirely on your infrastructure. Run <code>./install.sh</code> and the engines license themselves on first start — your users' identity data never leaves your systems.</td></tr></table>
+
+</div>
+
+<details>
+<summary><b>What every delivery contains</b></summary>
+
+- A Docker Compose file wiring only the engines your solution needs plus the Identity Hub
+- A generated backend / web / mobile project with your license keys already inside (identity-projects)
+- An install script and a hub wheel that license the engines on first run
+- On-device SDK bundles and app-bound licenses for Android / iOS when mobile is selected
+- SOLUTION.md and solution.json — the install + licensing guide, also exposed over MCP
+
+</details>
+
+<details>
+<summary><b>Supported targets</b></summary>
+
+| Target | Notes |
+| --- | --- |
+| **server** | Backend / REST API / AI agents (MCP), self-hosted Docker |
+| **web** | Web browser |
+| **android** | Android (native, on-device SDK) |
+| **ios** | iOS (native, on-device SDK) |
+| **flutter** | Flutter |
+| **react-native** | React Native |
+| **dotnet** | .NET / C# (REST client) |
+
+</details>
+
+---
+
+## API, SDKs & MCP
+
+- **REST API** — every engine is an HTTP endpoint on the self-hosted Identity Hub.
+- **Native SDKs** — on-device Android & iOS, app-bound to your application id.
+- **MCP** — the delivered guide is an MCP resource (`identity://solution`) so your coding agent reads the solution and calls the identity checks as tools.
+
+<details>
+<summary><b>Endpoints</b></summary>
+
+REST endpoints on the Identity Hub include `/api/v1/face/liveness`, `/api/v1/face/compare`, `/api/v1/documents/read`, `/api/v1/documents/liveness` and `/api/v1/verify`. MCP exposes `identity://solution` with the `solution_next_step` and `complete_solution` prompts.
+
+</details>
+
+---
+
+## 📞 Connect with us
+
+Questions about licensing, a pilot or your platform? **[Request an evaluation](https://faceonlive.com/contacts/)** or email **[contact@faceonlive.com](mailto:contact@faceonlive.com)**. You can also reach us on any of these channels:
+
+<p align="center">
+  <a href="https://faceonlive.com/" title="FaceOnLive website"><img src="media/brand/icons/faceonlive.svg" alt="FaceOnLive website" width="36" height="36"></a>&emsp;
+  <a href="mailto:contact@faceonlive.com" title="Email FaceOnLive"><img src="media/brand/icons/email.svg" alt="Email FaceOnLive" width="36" height="36"></a>&emsp;
+  <a href="https://www.linkedin.com/company/faceonlive-sdk/" title="FaceOnLive on LinkedIn"><img src="media/brand/icons/linkedin.svg" alt="FaceOnLive on LinkedIn" width="36" height="36"></a>&emsp;
+  <a href="https://x.com/face_on_live" title="FaceOnLive on X"><img src="media/brand/icons/x.svg" alt="FaceOnLive on X" width="36" height="36"></a>&emsp;
+  <a href="https://huggingface.co/FaceOnLive" title="FaceOnLive on Hugging Face"><img src="media/brand/icons/huggingface.svg" alt="FaceOnLive on Hugging Face" width="36" height="36"></a>&emsp;
+  <a href="https://rapidapi.com/organization/faceonlive-inc" title="FaceOnLive APIs on RapidAPI"><img src="media/brand/icons/api.svg" alt="FaceOnLive APIs on RapidAPI" width="36" height="36"></a>&emsp;
+  <a href="https://join.slack.com/t/faceonlive/shared_invite/zt-2drx19c5t-vQsR4TUGPD8oL7i7BXdKZA" title="FaceOnLive Slack"><img src="media/brand/icons/slack.svg" alt="FaceOnLive Slack" width="36" height="36"></a>&emsp;
+  <a href="https://wa.me/+17074043606" title="FaceOnLive on WhatsApp"><img src="media/brand/icons/whatsapp.svg" alt="FaceOnLive on WhatsApp" width="36" height="36"></a>&emsp;
+  <a href="https://t.me/faceonlive" title="FaceOnLive on Telegram"><img src="media/brand/icons/telegram.svg" alt="FaceOnLive on Telegram" width="36" height="36"></a>
+</p>
+
+<div align="center">
+
+<sub>All screenshots and animations are generated from the real application UI with isolated demo data — no real identity documents, credentials or customer data. See <code>readme-generator/</code>.</sub>
+
+<sub><a href="https://faceonlive.com">FaceOnLive</a> — self-hosted identity verification, trusted on your own infrastructure.</sub>
+
+</div>
