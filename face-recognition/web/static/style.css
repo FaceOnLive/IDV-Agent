@@ -18,12 +18,12 @@
   --gradient: linear-gradient(124deg, #f97316 0%, #fb923c 100%);
   --grid-dot: rgb(15 17 21 / 0.075);
   --checker: rgb(15 17 21 / 0.045);
-  --success: #10b981;
-  --success-fg: #047857;
+  --success: #f97316;
+  --success-fg: #c2410c;
   --danger: #ef4444;
   --danger-fg: #b91c1c;
-  --warning: #f59e0b;
-  --warning-fg: #b45309;
+  --warning: #eab308;
+  --warning-fg: #a16207;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(15 17 21 / 0.12);
   --radius: 14px;
   --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -45,9 +45,9 @@
   --accent-fg: #fdba74;
   --grid-dot: rgb(255 255 255 / 0.06);
   --checker: rgb(255 255 255 / 0.035);
-  --success-fg: #6ee7b7;
+  --success-fg: #fdba74;
   --danger-fg: #fca5a5;
-  --warning-fg: #fcd34d;
+  --warning-fg: #fde047;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.6);
   color-scheme: dark;
 }
@@ -312,7 +312,7 @@ img {
 
 .api-pill.is-online .api-dot {
   background: var(--success);
-  box-shadow: 0 0 0 3px rgb(16 185 129 / 0.18);
+  box-shadow: 0 0 0 3px rgb(249 115 22 / 0.18);
 }
 
 .api-pill.is-offline .api-dot {
@@ -1167,7 +1167,7 @@ kbd {
 }
 
 .status.success {
-  background: rgb(16 185 129 / 0.12);
+  background: rgb(249 115 22 / 0.12);
   color: var(--success-fg);
 }
 
@@ -1410,7 +1410,7 @@ kbd {
 .tone-success {
   --tone: var(--success);
   --tone-fg: var(--success-fg);
-  --tone-soft: rgb(16 185 129 / 0.12);
+  --tone-soft: rgb(249 115 22 / 0.12);
 }
 
 .tone-danger {
@@ -1422,7 +1422,7 @@ kbd {
 .tone-warning {
   --tone: var(--warning);
   --tone-fg: var(--warning-fg);
-  --tone-soft: rgb(245 158 11 / 0.14);
+  --tone-soft: rgb(234 179 8 / 0.14);
 }
 
 .tone-brand {

@@ -1092,7 +1092,7 @@
   /*                              Result components                           */
   /* ======================================================================== */
 
-  const TONE_HEX = { success: "#10b981", danger: "#ef4444", warning: "#f59e0b", brand: "#f97316", neutral: "#94a3b8" }
+  const TONE_HEX = { success: "#f97316", danger: "#ef4444", warning: "#eab308", brand: "#f97316", neutral: "#94a3b8" }
 
   function hero(o) {
     return `<div class="hero tone-${o.tone}">
