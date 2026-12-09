@@ -408,7 +408,7 @@
       <section class="topteaser" aria-label="FaceOnLive">
         <div class="topteaser-inner">
           <div class="tt-left">
-            <span class="tt-mark" aria-hidden="true"></span>
+            <img class="tt-mark" src="logo.svg" alt="" width="34" height="34" decoding="async">
             <div class="tt-copy">
               <span class="tt-name">FaceOnLive <span class="tt-dim">· ${esc(SPACE.title)}</span></span>
               <span class="tt-tag">Free demo — ship it on your own infrastructure</span>

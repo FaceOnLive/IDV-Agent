@@ -63,4 +63,13 @@ async def proxy(path: str, request: Request):
 
 
 # Static frontend (index.html at /). Mount last so /api/v1 wins.
-app.mount("/", StaticFiles(directory="static", html=True), name="static")
+class NoCacheStatic(StaticFiles):
+    """Serve the frontend with no-cache so a redeploy is picked up by browsers straight away."""
+
+    async def get_response(self, path, scope):
+        resp = await super().get_response(path, scope)
+        resp.headers["Cache-Control"] = "no-cache"
+        return resp
+
+
+app.mount("/", NoCacheStatic(directory="static", html=True), name="static")
