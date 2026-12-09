@@ -101,7 +101,7 @@ img {
 }
 
 ::selection {
-  background: rgb(148 101 234 / 0.25);
+  background: rgb(249 115 22 / 0.25);
 }
 
 :focus-visible {
@@ -176,12 +176,12 @@ img {
 .btn-gradient {
   background: var(--gradient);
   color: #fff;
-  box-shadow: 0 8px 24px -8px rgb(148 101 234 / 0.6);
+  box-shadow: 0 8px 24px -8px rgb(249 115 22 / 0.6);
 }
 
 .btn-gradient:hover:not(:disabled) {
   opacity: 0.93;
-  box-shadow: 0 12px 30px -8px rgb(45 183 249 / 0.55);
+  box-shadow: 0 12px 30px -8px rgb(251 146 60 / 0.55);
 }
 
 .btn-gradient:disabled {
@@ -449,7 +449,7 @@ img {
   border-radius: 15px;
   background: var(--gradient);
   color: #fff;
-  box-shadow: 0 12px 30px -12px rgb(148 101 234 / 0.8);
+  box-shadow: 0 12px 30px -12px rgb(249 115 22 / 0.8);
 }
 
 .tool-copy {
@@ -529,7 +529,7 @@ img {
   position: absolute;
   inset: 0;
   border-radius: 999px;
-  background: rgb(148 101 234 / 0.7);
+  background: rgb(249 115 22 / 0.7);
   animation: pg-attn-ping 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
 
@@ -555,10 +555,10 @@ img {
 @keyframes pg-attn-halo {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgb(148 101 234 / 0.45);
+    box-shadow: 0 0 0 0 rgb(249 115 22 / 0.45);
   }
   50% {
-    box-shadow: 0 0 0 7px rgb(148 101 234 / 0);
+    box-shadow: 0 0 0 7px rgb(249 115 22 / 0);
   }
 }
 
@@ -659,7 +659,7 @@ a.chip:hover {
 
 .input-card.is-active {
   border-color: color-mix(in srgb, var(--violet) 55%, transparent);
-  box-shadow: 0 0 0 4px rgb(148 101 234 / 0.12);
+  box-shadow: 0 0 0 4px rgb(249 115 22 / 0.12);
 }
 
 .input-head {
@@ -760,7 +760,7 @@ a.chip:hover {
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: rgb(148 101 234 / 0.07);
+  background: rgb(249 115 22 / 0.07);
 }
 
 .fit.scanning::after {
@@ -770,8 +770,8 @@ a.chip:hover {
   top: -30%;
   z-index: 3;
   height: 30%;
-  background: linear-gradient(180deg, transparent, rgb(45 183 249 / 0.3));
-  border-bottom: 2px solid rgb(45 183 249 / 0.85);
+  background: linear-gradient(180deg, transparent, rgb(251 146 60 / 0.3));
+  border-bottom: 2px solid rgb(251 146 60 / 0.85);
   animation: fp-scan 1.4s ease-in-out infinite;
 }
 
@@ -855,7 +855,7 @@ a.chip:hover {
   justify-content: center;
   border: 2px solid var(--violet);
   border-radius: 13px;
-  background: rgb(148 101 234 / 0.12);
+  background: rgb(249 115 22 / 0.12);
   backdrop-filter: blur(2px);
   color: var(--primary);
   font-weight: 700;
@@ -1266,7 +1266,7 @@ kbd {
   border-radius: 18px;
   background: var(--card);
   color: var(--primary);
-  box-shadow: 0 0 40px rgb(148 101 234 / 0.35);
+  box-shadow: 0 0 40px rgb(249 115 22 / 0.35);
 }
 
 .empty h2 {
@@ -1390,11 +1390,11 @@ kbd {
 }
 
 .json .k {
-  color: #c4b5fd;
+  color: #fdba74;
 }
 
 .json .s {
-  color: #7dd3fc;
+  color: #fcd34d;
 }
 
 .json .b {
@@ -1445,7 +1445,7 @@ kbd {
 }
 
 .tone-brand.hero {
-  background: linear-gradient(135deg, rgb(148 101 234 / 0.15), rgb(45 183 249 / 0.05));
+  background: linear-gradient(135deg, rgb(249 115 22 / 0.15), rgb(251 146 60 / 0.05));
 }
 
 .hero-row {
