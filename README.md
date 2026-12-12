@@ -9,7 +9,7 @@
 <p>Run face recognition, passive liveness detection, and ID document checks on your servers or your users' devices.</p>
 
 <p>
-<a href="https://docs.faceonlive.com/"><img src="media/brand/buttons/docs.svg" alt="Read the docs" width="137" height="28"></a>&nbsp;
+<a href="https://solutions.faceonlive.si/docs/"><img src="media/brand/buttons/docs.svg" alt="Read the docs" width="137" height="28"></a>&nbsp;
 <a href="https://huggingface.co/FaceOnLive"><img src="media/brand/buttons/demos.svg" alt="Try live demos" width="142" height="28"></a>&nbsp;
 <a href="https://faceonlive.com/contacts/"><img src="media/brand/buttons/evaluation.svg" alt="Request evaluation" width="152" height="28"></a>
 <br>
