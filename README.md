@@ -13,16 +13,6 @@
 <a href="https://huggingface.co/FaceOnLive"><img src="media/brand/buttons/demos.svg" alt="Try live demos" width="142" height="28"></a>&nbsp;
 <a href="https://faceonlive.com/contacts/"><img src="media/brand/buttons/evaluation.svg" alt="Request evaluation" width="152" height="28"></a>
 <br>
-  <a href="https://faceonlive.com/" title="FaceOnLive website"><img src="media/brand/icons/faceonlive.svg" alt="FaceOnLive website" width="24" height="24"></a>&ensp;
-  <a href="mailto:contact@faceonlive.com" title="Email FaceOnLive"><img src="media/brand/icons/email.svg" alt="Email FaceOnLive" width="24" height="24"></a>&ensp;
-  <a href="https://www.linkedin.com/company/faceonlive-sdk/" title="FaceOnLive on LinkedIn"><img src="media/brand/icons/linkedin.svg" alt="FaceOnLive on LinkedIn" width="24" height="24"></a>&ensp;
-  <a href="https://x.com/face_on_live" title="FaceOnLive on X"><img src="media/brand/icons/x.svg" alt="FaceOnLive on X" width="24" height="24"></a>&ensp;
-  <a href="https://huggingface.co/FaceOnLive" title="FaceOnLive on Hugging Face"><img src="media/brand/icons/huggingface.svg" alt="FaceOnLive on Hugging Face" width="24" height="24"></a>&ensp;
-  <a href="https://rapidapi.com/organization/faceonlive-inc" title="FaceOnLive APIs on RapidAPI"><img src="media/brand/icons/api.svg" alt="FaceOnLive APIs on RapidAPI" width="24" height="24"></a>&ensp;
-  <a href="https://join.slack.com/t/faceonlive/shared_invite/zt-2drx19c5t-vQsR4TUGPD8oL7i7BXdKZA" title="FaceOnLive Slack"><img src="media/brand/icons/slack.svg" alt="FaceOnLive Slack" width="24" height="24"></a>&ensp;
-  <a href="https://wa.me/+17074043606" title="FaceOnLive on WhatsApp"><img src="media/brand/icons/whatsapp.svg" alt="FaceOnLive on WhatsApp" width="24" height="24"></a>&ensp;
-  <a href="https://t.me/faceonlive" title="FaceOnLive on Telegram"><img src="media/brand/icons/telegram.svg" alt="FaceOnLive on Telegram" width="24" height="24"></a>
-<br>
 <a href="https://solutions.faceonlive.si/"><img src="media/brand/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23"></a>&nbsp;
 Self-hosted identity checks for AI agents via MCP and REST.
 </p>
